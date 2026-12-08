@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-07T07:20:00+01:00",
+  "bijgewerkt": "2026-12-08T07:20:00+01:00",
   "melding": "Vandaag stap 2: 8× 1,5 minuut hardlopen",
   "doel": {
     "titel": "5 Engelse Mijl · Cascaderun Hoogeveen · 18 april 2027",
@@ -10,23 +10,28 @@
     "km": null
   },
   "vandaag": {
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "titel": "Stap 2: 8× 1,5 min hardlopen",
     "type": "easy",
-    "beschrijving": "5 minuten wandelen, dan 8 keer 1,5 minuut rustig hardlopen met 2 minuten wandelen ertussen, en 5 minuten uitwandelen. Droog, 3 à 5 graden en weinig wind: tussen 12 en 16 uur is het fijnst. Dinsdag en woensdag wordt het winderig.",
+    "beschrijving": "5 minuten wandelen, dan 8 keer 1,5 minuut rustig hardlopen met 2 minuten wandelen ertussen, en 5 minuten uitwandelen. Vanmiddag droog, 5 graden met een stevig windje: tussen 14 en 17 uur is het fijnst.",
     "doel": "Weer in het ritme komen",
     "status": "gepland",
     "in_garmin": true
   },
   "vooruitblik": [
     {
-      "wanneer": "Di",
-      "titel": "Rust of Pilates (of stap 2 als het vandaag niet lukt)",
+      "wanneer": "Wo",
+      "titel": "Rust of Pilates (stap 2 als het vandaag niet lukt; harde wind)",
       "type": "rust"
     },
     {
-      "wanneer": "Wo/Do",
-      "titel": "Stap 3 als stap 2 goed gaat (woensdag stormachtig)",
+      "wanneer": "Do/Vr",
+      "titel": "Stap 3 als stap 2 goed gaat (donderdag regen en storm)",
+      "type": "easy"
+    },
+    {
+      "wanneer": "Weekend",
+      "titel": "Stap 3 of rust",
       "type": "easy"
     }
   ],
@@ -428,6 +433,15 @@
     },
     {
       "datum": "2026-12-07",
+      "titel": "Stap 2: 8× 1,5 min hardlopen",
+      "type": "easy",
+      "afstand_km": null,
+      "duur_min": null,
+      "tempo": null,
+      "status": "overgeslagen"
+    },
+    {
+      "datum": "2026-12-08",
       "titel": "Stap 2: 8× 1,5 min hardlopen",
       "type": "easy",
       "afstand_km": null,
