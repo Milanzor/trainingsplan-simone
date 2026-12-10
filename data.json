@@ -1,6 +1,6 @@
 {
-  "bijgewerkt": "2026-12-09T07:20:00+01:00",
-  "melding": "Vandaag stap 2: 8× 1,5 minuut hardlopen",
+  "bijgewerkt": "2026-12-10T07:20:00+01:00",
+  "melding": "Vandaag rust (storm). Morgen stap 2",
   "doel": {
     "titel": "5 Engelse Mijl · Cascaderun Hoogeveen · 18 april 2027",
     "toelichting": "8 km sterk en zonder wandelen uitlopen."
@@ -10,23 +10,23 @@
     "km": null
   },
   "vandaag": {
-    "datum": "2026-12-09",
-    "titel": "Stap 2: 8× 1,5 min hardlopen",
-    "type": "easy",
-    "beschrijving": "5 minuten wandelen, dan 8 keer 1,5 minuut rustig hardlopen met 2 minuten wandelen ertussen, en 5 minuten uitwandelen. Zacht (10 graden) maar veel wind, rond 13 uur een bui: tussen 15 en 18 uur is het droog. Begin met wind tegen, dan heb je hem op de terugweg mee.",
-    "doel": "Weer in het ritme komen",
+    "datum": "2026-12-10",
+    "titel": "Rust",
+    "type": "rust",
+    "beschrijving": "Vandaag stormt en regent het de hele dag, dus rust. Morgen staat stap 2 op je horloge: droog tussen 12 en 15 uur, 6 à 7 graden en veel minder wind.",
+    "doel": "Fris aan stap 2 beginnen",
     "status": "gepland",
-    "in_garmin": true
+    "in_garmin": false
   },
   "vooruitblik": [
     {
-      "wanneer": "Do",
-      "titel": "Rust (regen en storm)",
-      "type": "rust"
+      "wanneer": "Vr",
+      "titel": "Stap 2: 8× 1,5 min hardlopen (staat op je horloge)",
+      "type": "easy"
     },
     {
-      "wanneer": "Vr/Za",
-      "titel": "Stap 3 als stap 2 goed gaat, anders stap 2",
+      "wanneer": "Za/Zo",
+      "titel": "Rust, daarna stap 3 als stap 2 goed ging",
       "type": "easy"
     }
   ],
@@ -448,6 +448,15 @@
       "datum": "2026-12-09",
       "titel": "Stap 2: 8× 1,5 min hardlopen",
       "type": "easy",
+      "afstand_km": null,
+      "duur_min": null,
+      "tempo": null,
+      "status": "overgeslagen"
+    },
+    {
+      "datum": "2026-12-10",
+      "titel": "Rust (storm)",
+      "type": "rust",
       "afstand_km": null,
       "duur_min": null,
       "tempo": null,
